@@ -1,0 +1,9 @@
+# What an agent is told about a chart; chart.ts runs the actions. In
+# english, never translated: see AgentContractService.
+type: chart
+description: "A chart — a line, bars, a donut, a map… — over the data the page gives it, the period picked on the page when there is one: read it as figures with `read`."
+actions:
+  read:
+    description: "The chart as figures: its categories and each series' values in order (or points, cells…), each list cut past 60 (`cut`: its whole length)."
+    annotations:
+      readOnlyHint: true

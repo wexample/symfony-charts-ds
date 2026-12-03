@@ -14,6 +14,7 @@ import {
 } from 'echarts/components';
 import { SVGRenderer } from 'echarts/renderers';
 import type { ECharts, EChartsCoreOption } from 'echarts/core';
+import type { AgentActionsImplementation } from '@wexample/symfony-loader/js/Interfaces/AgentComponentInterface';
 
 // Only what the types below draw, so that a page carries a part of ECharts and
 // not the whole of it. Svg and not canvas: sharp on paper and in an export.
@@ -32,6 +33,10 @@ echarts.use([
   VisualMapComponent,
   SVGRenderer,
 ]);
+
+// How many values of a list an agent is told: past it, the list is cut,
+// its whole length said.
+const AGENT_VALUES_MAX = 60;
 
 // The countries of the map type, registered once whichever chart asks first.
 const WORLD_MAP = 'world';
@@ -190,6 +195,63 @@ export default class extends Component {
   // The period-nav's period its points are restricted to (`period`).
   private period: PeriodBounds | null = null;
   private forgetPeriod?: () => void;
+
+  // To an agent (`chart.ai.yml`): what the chart says, as figures — its
+  // categories and the values of each series, the points of a scatter, the
+  // cells of a heatmap —, each list cut past a length.
+  public getAgentLabel(): string | undefined {
+    const card = this.el.closest('.chart--card') ?? this.el;
+
+    return card.querySelector('.block--title-label')?.textContent?.trim()
+      || this.el.querySelector('.chart--canvas')?.getAttribute('aria-label')
+      || undefined;
+  }
+
+  public getAgentState(): Record<string, any> {
+    return { type: this.options?.type ?? null, ...(this.loading ? { loading: true } : {}) };
+  }
+
+  public getAgentActions(): AgentActionsImplementation {
+    const cut = <T>(list: T[] | undefined, max = AGENT_VALUES_MAX): T[] | undefined => (list ? list.slice(0, max) : undefined);
+
+    return {
+      // Not drawn yet — waiting to be seen —: read from what it was given,
+      // or asked of its source.
+      read: async () => {
+        if (!Object.keys(this.data).length) {
+          if (this.options?.source) {
+            await this.fetchData(this.options.source, true);
+          } else {
+            this.data = this.options?.data ?? {};
+          }
+        }
+
+        const data = this.data as Record<string, any>;
+        const read: Record<string, any> = { type: this.options?.type ?? null };
+
+        if (data.categories) {
+          read.categories = cut(data.categories);
+        }
+
+        if (data.series) {
+          read.series = data.series.map((series: ChartSeries) => ({
+            name: series.name,
+            ...(series.points ? { points: cut(series.points.map((point) => ({ label: point.label, x: point.x, y: point.y }))) } : { values: cut(series.values as unknown[]) }),
+          }));
+        }
+
+        for (const key of ['load', 'capacity', 'actual', 'forecast', 'samples', 'x', 'y', 'values']) {
+          if (Array.isArray(data[key]) && !(key === 'values' && data.series)) {
+            read[key] = cut(data[key]);
+          }
+        }
+
+        const longest = Math.max(0, ...Object.values(data).filter(Array.isArray).map((list: unknown[]) => list.length));
+
+        return longest > AGENT_VALUES_MAX ? { ...read, cut: longest } : read;
+      },
+    };
+  }
 
   // A chart is a library to start: it waits to be seen (`lazy: false` on a
   // call to draw it at once, at the top of a page).

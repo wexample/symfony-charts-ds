@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-charts-ds",
   "description": "Design-system side of symfony-charts: ECharts components and sparklines",
-  "version": "10.0.14",
+  "version": "10.0.15",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -23,7 +23,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-charts": ">=6.0.0",
-    "wexample/symfony-design-system": ">=57.0.0",
+    "wexample/symfony-design-system": ">=58.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
     "wexample/symfony-loader": ">=34.0.0"
   },

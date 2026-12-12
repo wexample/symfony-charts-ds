@@ -1,35 +1,35 @@
 {
     "components/chart/chart.ar.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -37,7 +37,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -45,49 +45,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.bn.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -95,7 +95,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -103,49 +103,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.de.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -153,7 +153,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -161,49 +161,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.es.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -211,7 +211,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -219,49 +219,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.fa.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -269,7 +269,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -277,49 +277,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.fi.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -327,7 +327,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -335,49 +335,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.he.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -385,7 +385,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -393,49 +393,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.hi.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -443,7 +443,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -451,49 +451,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.id.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -501,7 +501,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -509,49 +509,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.it.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -559,7 +559,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -567,49 +567,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.ja.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -617,7 +617,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -625,49 +625,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.ko.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -675,7 +675,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -683,49 +683,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.nl.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -733,7 +733,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -741,49 +741,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.pl.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -791,7 +791,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -799,49 +799,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.pt_BR.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -849,7 +849,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -857,49 +857,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.ru.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -907,7 +907,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -915,49 +915,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.th.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -965,7 +965,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -973,49 +973,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.tr.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -1023,7 +1023,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -1031,49 +1031,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.ur.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -1081,7 +1081,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -1089,49 +1089,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.vi.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -1139,7 +1139,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -1147,49 +1147,49 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     },
     "components/chart/chart.zh.yml": {
         "empty": {
-            "hash": "7c010c6f319634c26e90efe904198cd0",
+            "hash": "479c5cd6031b1ce0c3cf9b4eb297e02d",
             "engine": "syrtis"
         },
         "label": {
-            "hash": "ad56eb0792a31fea1538a928e7eaf8e1",
+            "hash": "e3b7204a8ac8a28eee7736fad91d03fd",
             "engine": "syrtis"
         },
         "word.actual": {
-            "hash": "252326894ea9ea11f3d60393a4fd6397",
+            "hash": "1e5480b2e302b3ed97796d679b12d7b8",
             "engine": "syrtis"
         },
         "word.capacity": {
-            "hash": "ef17e3e74de58c28c4efdb5ccc29c258",
+            "hash": "beac8ec9da7dcfed6c1a96c2da8c5e79",
             "engine": "syrtis"
         },
         "word.confidence": {
-            "hash": "22457e1cc743aba2f7f8d484badf35e9",
+            "hash": "399d14234f31010d98a101c9ca9bd8fd",
             "engine": "syrtis"
         },
         "word.count": {
-            "hash": "cc1f639ace6a9c184359507cd2be7c0c",
+            "hash": "dfdeab45bb719678073b7b12ea4c7e6f",
             "engine": "syrtis"
         },
         "word.forecast": {
-            "hash": "4a42e0bc0fd1f6e5e18d2ae4d4260848",
+            "hash": "79be756ae34a1c6867cdeb66adb69997",
             "engine": "syrtis"
         },
         "word.load": {
-            "hash": "0537b452b8353298d94dec7eedaae235",
+            "hash": "1cfbdb28cedf2b71caf36cfd58aeccd5",
             "engine": "syrtis"
         },
         "word.max": {
@@ -1197,7 +1197,7 @@
             "engine": "syrtis"
         },
         "word.median": {
-            "hash": "192e27af2a4f3c4cd556fe245e125be1",
+            "hash": "b09e8b147862de04e6e2e28fafd126be",
             "engine": "syrtis"
         },
         "word.min": {
@@ -1205,15 +1205,15 @@
             "engine": "syrtis"
         },
         "word.q1": {
-            "hash": "f0e66714c3a794798c3036ccde8cc003",
+            "hash": "77ebd8ade3a0cf5c6f55743a837e11f0",
             "engine": "syrtis"
         },
         "word.q3": {
-            "hash": "6acac78479067d4c77752a45ecfea5f1",
+            "hash": "c91f984de81e5333415de96554b1dc5d",
             "engine": "syrtis"
         },
         "word.today": {
-            "hash": "b302b053e38d44e2ef5b3051186e5b70",
+            "hash": "520ba7a71327244c4321a9ef15769557",
             "engine": "syrtis"
         }
     }

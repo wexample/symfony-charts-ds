@@ -36,17 +36,17 @@ zh:
   label: 图表
   empty: 没有数据可显示。
   word:
-    actual: 实际值
-    forecast: 预测值
+    actual: 实际
+    forecast: 预测
     confidence: 置信区间
     today: 今天
     load: 负载
     capacity: 容量
-    count: 计数
+    count: 数量
     min: 最小值
-    q1: 第一四分位数
+    q1: 第一个四分位数
     median: 中位数
-    q3: 第三四分位数
+    q3: 第三个四分位数
     max: 最大值
 
 ar:
@@ -55,9 +55,9 @@ ar:
   word:
     actual: فعلي
     forecast: توقع
-    confidence: 'نطاق الثقة'
+    confidence: 'فترة الثقة'
     today: اليوم
-    load: حمولة
+    load: تحميل
     capacity: سعة
     count: عدد
     min: أدنى
@@ -67,67 +67,67 @@ ar:
     max: أقصى
 
 hi:
-  label: चार्ट
+  label: ग्राफ़
   empty: 'दिखाने के लिए कोई डेटा नहीं है।'
   word:
     actual: वास्तविक
     forecast: पूर्वानुमान
-    confidence: 'विश्वसनीयता बैंड'
+    confidence: 'विश्वसनीयता की सीमा'
     today: आज
-    load: लोड
+    load: भार
     capacity: क्षमता
-    count: गिनती
+    count: संख्या
     min: न्यूनतम
-    q1: '1रा क्वारटाइल'
-    median: माध्य
-    q3: '3रा क्वारटाइल'
+    q1: 'प्रथम चौथाई'
+    median: माध्यिका
+    q3: 'तीसरा चौथाई'
     max: अधिकतम
 
 he:
   label: גרף
-  empty: 'אין נתונים להציג.'
+  empty: 'אין נתונים להצגה.'
   word:
-    actual: נוכחי
+    actual: אמיתי
     forecast: תחזית
     confidence: 'טווח ביטחון'
     today: היום
     load: עמסה
     capacity: קיבולת
-    count: ספירה
+    count: מספר
     min: מינימום
     q1: 'רבעון ראשון'
-    median: חציון
+    median: מדיана
     q3: 'רבעון שלישי'
     max: מקסימום
 
 fa:
   label: نمودار
-  empty: 'داده‌ای برای نمایش وجود ندارد.'
+  empty: 'هیچ داده‌ای برای نمایش وجود ندارد.'
   word:
     actual: واقعی
     forecast: پیش‌بینی
-    confidence: 'باند اطمینان'
+    confidence: 'فاصله اطمینان'
     today: امروز
     load: بار
     capacity: ظرفیت
     count: تعداد
     min: حداقل
-    q1: 'نخستین چارک'
+    q1: 'ربع اول'
     median: میانه
-    q3: 'سومین چارک'
+    q3: 'ربع سوم'
     max: حداکثر
 
 ur:
-  label: چارٹ
-  empty: 'دکھانے کے لیے کوئی ڈیٹا نہیں۔'
+  label: گراف
+  empty: 'دکھانے کے لیے کوئی ڈیٹا نہیں ہے۔'
   word:
     actual: حقیقی
-    forecast: 'پیش بینی'
-    confidence: 'اعتماد کا بینڈ'
+    forecast: 'پیش گوئی'
+    confidence: 'اعتماد کا وقفہ'
     today: آج
-    load: لوڈ
+    load: بوجھ
     capacity: صلاحیت
-    count: شمار
+    count: تعداد
     min: 'کم از کم'
     q1: 'پہلا چوتھائی'
     median: درمیانی
@@ -135,33 +135,33 @@ ur:
     max: 'زیادہ سے زیادہ'
 
 ja:
-  label: チャート
-  empty: 表示するデータがありません。
+  label: グラフ
+  empty: 表示するデータはありません。
   word:
-    actual: 実績
+    actual: 実際
     forecast: 予測
     confidence: 信頼区間
     today: 今日
     load: 負荷
     capacity: 容量
-    count: 件数
+    count: 数
     min: 最小
-    q1: 1四分位数
+    q1: 第1四分位数
     median: 中央値
-    q3: 3四分位数
+    q3: 第3四分位数
     max: 最大
 
 ko:
-  label: 차트
+  label: 그래프
   empty: '표시할 데이터가 없습니다.'
   word:
     actual: 실제
-    forecast: 예상
+    forecast: 예측
     confidence: '신뢰 구간'
     today: 오늘
     load: 부하
     capacity: 용량
-    count: 개수
+    count: 수
     min: 최소
     q1: 1사분위
     median: 중앙값
@@ -169,48 +169,48 @@ ko:
     max: 최대
 
 bn:
-  label: চার্ট
-  empty: 'দেখানোর জন্য কোনো তথ্য নেই।'
+  label: গ্রাফ
+  empty: 'প্রদর্শনের জন্য কোনো তথ্য নেই।'
   word:
     actual: বাস্তব
     forecast: পূর্বাভাস
-    confidence: 'বিশ্বাসের পরিসর'
+    confidence: 'বিশ্বাসের পরিসীমা'
     today: আজ
     load: লোড
     capacity: ক্ষমতা
-    count: গণনা
+    count: সংখ্যা
     min: ন্যূনতম
-    q1: '১ম কোয়ার্টাইল'
-    median: মধ্যম
-    q3: '৩য় কোয়ার্টাইল'
+    q1: 'প্রথম কোয়ার্টাইল'
+    median: মিডিয়ান
+    q3: 'তৃতীয় কোয়ার্টাইল'
     max: সর্বাধিক
 
 th:
-  label: แผนภูมิ
+  label: กราฟ
   empty: ไม่มีข้อมูลให้แสดง.
   word:
     actual: จริง
-    forecast: คาดการณ์
-    confidence: แถบความเชื่อมั่น
+    forecast: การคาดการณ์
+    confidence: ช่วงความเชื่อมั่น
     today: วันนี้
     load: โหลด
     capacity: ความจุ
     count: จำนวน
     min: น้อยที่สุด
-    q1: 'ควอไตล์ที่ 1'
-    median: มัธยฐาน
-    q3: 'ควอไตล์ที่ 3'
+    q1: 'ควอไทล์ที่ 1'
+    median: ค่ากลาง
+    q3: 'ควอไทล์ที่ 3'
     max: มากที่สุด
 
 de:
-  label: Diagramm
-  empty: 'Keine Daten vorhanden.'
+  label: Grafik
+  empty: 'Keine Daten anzuzeigen.'
   word:
-    actual: Aktuell
+    actual: Tatsächlich
     forecast: Prognose
-    confidence: Konfidenzband
+    confidence: Vertrauensintervall
     today: Heute
-    load: Laden
+    load: Ladung
     capacity: Kapazität
     count: Anzahl
     min: Min
@@ -221,19 +221,19 @@ de:
 
 fi:
   label: Kaavio
-  empty: 'Ei näyttöön asetettavia tietoja.'
+  empty: 'Ei näytettävää tietoa.'
   word:
-    actual: Todellinen
+    actual: Reaalinen
     forecast: Ennuste
     confidence: Luottamusväli
     today: Tänään
-    load: Kuormitus
+    load: Kuorma
     capacity: Kapasiteetti
-    count: Lukumäärä
+    count: Määrä
     min: Min
-    q1: '1. kvartiili'
+    q1: '1. kvartti'
     median: Mediaani
-    q3: '3. kvartiili'
+    q3: '3. kvartti'
     max: Maksimi
 
 ru:
@@ -245,7 +245,7 @@ ru:
     confidence: 'Доверительный интервал'
     today: Сегодня
     load: Загрузка
-    capacity: Вместимость
+    capacity: Ёмкость
     count: Количество
     min: Мин
     q1: '1-й квартиль'
@@ -257,11 +257,11 @@ pl:
   label: Wykres
   empty: 'Brak danych do wyświetlenia.'
   word:
-    actual: Aktualny
+    actual: Rzeczywisty
     forecast: Prognoza
-    confidence: 'Pasmo ufności'
+    confidence: 'Przedział ufności'
     today: Dziś
-    load: Obciążenie
+    load: Ładunek
     capacity: Pojemność
     count: Liczba
     min: Min
@@ -274,13 +274,13 @@ es:
   label: Gráfico
   empty: 'No hay datos para mostrar.'
   word:
-    actual: Actual
+    actual: Real
     forecast: Pronóstico
-    confidence: 'Banda de confianza'
+    confidence: 'Intervalo de confianza'
     today: Hoy
-    load: Cargar
+    load: Carga
     capacity: Capacidad
-    count: Conteo
+    count: Número
     min: Mín
     q1: '1er cuartil'
     median: Mediana
@@ -289,7 +289,7 @@ es:
 
 it:
   label: Grafico
-  empty: 'Nessun dato da mostrare.'
+  empty: 'Nessun dato da visualizzare.'
   word:
     actual: Reale
     forecast: Previsione
@@ -297,7 +297,7 @@ it:
     today: Oggi
     load: Carico
     capacity: Capacità
-    count: Conteggio
+    count: Numero
     min: Min
     q1: '1° quartile'
     median: Mediana
@@ -306,15 +306,15 @@ it:
 
 pt_BR:
   label: Gráfico
-  empty: 'Nenhum dado para mostrar.'
+  empty: 'Nenhum dado a exibir.'
   word:
-    actual: Atual
+    actual: Real
     forecast: Previsão
-    confidence: 'Banda de confiança'
+    confidence: 'Intervalo de confiança'
     today: Hoje
     load: Carga
     capacity: Capacidade
-    count: Contagem
+    count: Número
     min: Mín
     q1: '1º quartil'
     median: Mediana
@@ -344,24 +344,24 @@ vi:
   word:
     actual: 'Thực tế'
     forecast: 'Dự báo'
-    confidence: 'Băng độ tin cậy'
+    confidence: 'Khoảng tin cậy'
     today: 'Hôm nay'
     load: Tải
     capacity: 'Dung lượng'
     count: 'Số lượng'
     min: 'Tối thiểu'
-    q1: 'Tứ phân vị 1'
+    q1: 'Phân vị 1'
     median: 'Trung vị'
-    q3: 'Tứ phân vị 3'
+    q3: 'Phân vị 3'
     max: 'Tối đa'
 
 id:
   label: Grafik
   empty: 'Tidak ada data untuk ditampilkan.'
   word:
-    actual: Aktual
-    forecast: Perkiraan
-    confidence: 'Rentang keyakinan'
+    actual: Realisasi
+    forecast: Prakiraan
+    confidence: 'Interval kepercayaan'
     today: 'Hari ini'
     load: Beban
     capacity: Kapasitas
@@ -374,9 +374,9 @@ id:
 
 nl:
   label: Grafiek
-  empty: 'Geen gegevens om te tonen.'
+  empty: 'Geen gegevens om weer te geven.'
   word:
-    actual: Actueel
+    actual: Werkelijk
     forecast: Voorspelling
     confidence: Betrouwbaarheidsinterval
     today: Vandaag

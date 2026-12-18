@@ -1,9 +1,11 @@
 @use '@wexample/symfony-design-system/css/shapes/block';
+@use '@wexample/symfony-design-system/components/spinner/spinner';
 // The chart takes the width it is given and a height of its own, which a page
 // sets through --chart-height. Everything inside the canvas is ECharts' svg,
 // coloured from the roles of the system by chart.ts.
 .chart {
   --chart-height: 18rem;
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -12,6 +14,19 @@
 .chart--canvas {
   width: 100%;
   height: var(--chart-height);
+}
+
+// The data on its way: the spinner in the middle of the chart, over what is
+// already drawn.
+.chart--loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  pointer-events: none;
+
+  &[hidden] {
+    display: none;
+  }
 }
 
 // Nothing to draw: a placeholder the chart's height, its frame dashed as a

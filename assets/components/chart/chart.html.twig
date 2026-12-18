@@ -29,6 +29,11 @@
              q3: '@component::word.q3' | trans,
              max: '@component::word.max' | trans,
          }|json_encode }}"></div>
+    {#- The data on its way: the spinner of the system over the room the
+        chart takes, the one every other wait of the page shows. -#}
+    <div class="chart--loading" hidden>
+        {% include '@WexampleSymfonyDesignSystemBundle/components/spinner/spinner.html.twig' only %}
+    </div>
     {#- Nothing to draw: the room the chart would have taken, held by a
         placeholder saying so, so the page does not jump when data comes. -#}
     <div class="chart--empty" hidden>

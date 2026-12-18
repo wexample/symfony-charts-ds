@@ -421,7 +421,7 @@ export default class extends Component {
     this.loading = true;
 
     if (!silent) {
-      this.chart?.showLoading('default', { text: '', color: this.theme().accent, maskColor: 'transparent' });
+      this.showLoading(true);
     }
 
     try {
@@ -434,7 +434,17 @@ export default class extends Component {
       this.data = this.pivot(points);
     } finally {
       this.loading = false;
-      this.chart?.hideLoading();
+      this.showLoading(false);
+    }
+  }
+
+  // The spinner of the system, not ECharts' own: a chart waits as the rest
+  // of the page does.
+  private showLoading(shown: boolean): void {
+    const loading = this.el.querySelector<HTMLElement>('.chart--loading');
+
+    if (loading) {
+      loading.hidden = !shown;
     }
   }
 

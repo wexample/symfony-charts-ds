@@ -38,6 +38,10 @@ echarts.use([
 // its whole length said.
 const AGENT_VALUES_MAX = 60;
 
+// What a tooltip's formatter answers is set as markup: a word that comes from
+// the data — a category, a series, a column — goes through this first.
+const escape = (text: string): string => echarts.format.encodeHTML(text);
+
 // The countries of the map type, registered once whichever chart asks first.
 const WORLD_MAP = 'world';
 let worldMapLoading: Promise<void> | null = null;
@@ -583,7 +587,7 @@ export default class extends Component {
       tooltip: {
         ...this.tooltip(theme),
         trigger: 'item',
-        formatter: (params: any) => `${params.marker} ${params.name}<br><strong>${full(params.value)}</strong> · ${params.percent} %`,
+        formatter: (params: any) => `${params.marker} ${escape(params.name)}<br><strong>${full(params.value)}</strong> · ${params.percent} %`,
       },
       series: [{
         type: 'pie',
@@ -622,7 +626,7 @@ export default class extends Component {
       tooltip: {
         ...this.tooltip(theme),
         trigger: 'item',
-        formatter: (params: any) => `${name(params.name)}<br><strong>${full(Number.isNaN(params.value) ? null : params.value)}</strong>`,
+        formatter: (params: any) => `${escape(name(params.name))}<br><strong>${full(Number.isNaN(params.value) ? null : params.value)}</strong>`,
       },
       visualMap: {
         type: 'continuous',
@@ -676,7 +680,7 @@ export default class extends Component {
         formatter: (params: any[]) => {
           const index = params[0].dataIndex;
 
-          return `${categories[index]}<br>${this.words.load} : <strong>${full(load[index])}</strong> (${percent(index)})<br>${this.words.capacity} : ${full(capacity[index])}`;
+          return `${escape(categories[index])}<br>${this.words.load} : <strong>${full(load[index])}</strong> (${percent(index)})<br>${this.words.capacity} : ${full(capacity[index])}`;
         },
       },
       // Room on the right for the label written past the longest bar.
@@ -790,7 +794,7 @@ export default class extends Component {
         ...this.tooltip(theme),
         formatter: (params: any[]) => {
           const index = params[0].dataIndex;
-          const lines = [categories[index]];
+          const lines = [escape(categories[index])];
 
           if (actual[index] !== null && actual[index] !== undefined) {
             lines.push(`${this.words.actual} : <strong>${full(actual[index])}</strong>`);
@@ -831,7 +835,7 @@ export default class extends Component {
           const [min, q1, median, q3, max] = (params.value as number[]).slice(-5);
 
           return [
-            `${params.marker} ${params.name}`,
+            `${params.marker} ${escape(params.name)}`,
             `${this.words.max} : ${full(max)}`,
             `${this.words.q3} : ${full(q3)}`,
             `${this.words.median} : <strong>${full(median)}</strong>`,
@@ -933,7 +937,7 @@ export default class extends Component {
       tooltip: {
         ...this.tooltip(theme),
         trigger: 'item',
-        formatter: (params: any) => `${name(params.value)}<br><strong>${params.seriesIndex === 1 ? '—' : full(params.value[2])}</strong>`,
+        formatter: (params: any) => `${escape(name(params.value))}<br><strong>${params.seriesIndex === 1 ? '—' : full(params.value[2])}</strong>`,
       },
       xAxis: { ...this.categoryAxis(theme, columns), splitArea: { show: false } },
       yAxis: { ...this.categoryAxis(theme, rows), splitArea: { show: false } },
@@ -987,7 +991,6 @@ export default class extends Component {
     }
 
     const full = this.formatter(false);
-    const escape = echarts.format.encodeHTML;
     const xLabel = this.options.xLabel ?? '';
     const yLabel = this.options.yLabel ?? '';
     const sizes = series

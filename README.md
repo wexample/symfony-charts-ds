@@ -1,6 +1,6 @@
 # symfony-charts-ds
 
-Version: 10.0.25
+Version: 11.0.0
 
 Design-system side of symfony-charts: ECharts components and sparklines
 
